@@ -8,8 +8,6 @@ This is a take-home design exercise. Read it through, then send us a design doc.
 2. Add your submission to your forked repository. We recommend adding a `DESIGN.md` file at the root, but a PDF or another clear document format is also acceptable.
 3. When you are ready, send us a link to your forked repository as your submission.
 
-Submit your repository link by *[deadline]* to *[contact]*.
-
 ## Overview
 
 Design "Remote View". Remote View is a product we want to provide to our customers, that allows them to access a video stream of their machinery using the Vention website.
@@ -56,7 +54,5 @@ Your design doc should include:
 - Failure modes.
 
 ## Live Session
-
-The live session is one hour.
 
 You will present your design for about 15 minutes. We will then probe trade-offs, failure modes, and extensions together for the rest of the session. We will push on decisions and ask you to extend your design live, so bring reasoning, not a script.
